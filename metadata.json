@@ -1,0 +1,6 @@
+{
+  "name": "Jd'Ashop",
+  "description": "Plateforme e-commerce de Jeunesse d'Afrique proposant de la vente en gros et au détail avec paiement en ligne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
